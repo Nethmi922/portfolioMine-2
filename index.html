@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="mediaquaries.css">
+
+    </head>
+    <body>
+        <div id="particles-js" class="live-wallpaper"></div>
+
+            <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+        
+            <script src="script.js"></script>
+    
+
+                <nav id="desktop-nav">
+                    <div class="logo">NETHMI NAVODYA</div>
+                    <div>
+                        <ul class="nav-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    </nav>
+                    <nav id="hamburger-nav">
+                    <div class="logo">Nethmi</div>
+                    <div class="hamburger-menu">
+                        <div class="hamburger-icon" onclick="toggleMenu()">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        </div>
+                        <div class="menu-links">
+                        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                        <li><a href="#education" onclick="toggleMenu()">Education</a></li>
+                        <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+                        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+                        </div>
+                    </div>
+                    </nav>
+
+                        <section id="profile">
+                    
+                        <div class="section__pic-container">
+                            <img src="./assets/office-image-black.png" alt="Nethmi Navodya's profile picture" />
+                        </div>
+                        <div class="section__text">
+                            <p class="section__text__p1-hello">Hello, I'm</p>
+                            <h1 class="title">Nethmi Navodya</h1>
+                            <p class="section__text__p2">Software Engineering undergraduate</p>
+                            <div class="btn-container">
+                            <button
+                                class="btn btn-color-2"
+                                onclick="window.open('./assets/SE_2023_045.pdf')"
+                            > 
+                                Download CV
+                            </button>
+                            <button class="btn btn-color-1" onclick="location.href='./#contact'">
+                                Contact Info
+                            </button>
+                            </div>
+                            <div id="socials-container">
+                            <img
+                                src="./assets/linkedin-image.png"
+                                alt="My LinkedIn profile"
+                                class="icon"
+                                onclick="location.href='https://www.linkedin.com/in/nethmi-navodya-75b521348/'"
+                            />
+                            <img
+                                src="./assets/github-image.png"
+                                alt="My Github profile"
+                                class="icon"
+                                onclick="location.href='https://github.com/Nethmi922'"
+                            />
+                            </div>
+                        </div>
+                    
+                    
+                    </section>
+                    <section id="about">
+                    <p class="section__text__p1">GET TO KNOW MORE</p>
+                    <h1 class="title">About Me</h1>
+                    <div class="section-container">
+                        <div class="details-container">
+                        
+                    
+                            
+                                <p>
+                                I am a first-year Software Engineering undergraduate at the University of Kelaniya, driven by a dual passion for technical precision and creative expression. My journey in the world of technology began with a curiosity about how digital systems are built and secured, leading me to master a versatile stack including Java, JavaScript, and Web Technologies. I view code not just as a set of instructions, but as a canvas for solving
+                                    complex problems and creating meaningful user experiences.
+                                </p>  
+                                
+                                <p>
+                                    What sets my approach apart is my background in the creative arts and psychology. I believe that the best software isn't just functional; it should be intuitive and visually communicative. This is why I advocate for the power of visual diagrams in technical documentation—bridging the gap between complex architecture and human understanding. Whether
+                                    I am designing a responsive UI or diving into the logic of Data Structures, I aim for a balance of efficiency and aesthetics.
+                                    
+                                </p>    
+                                
+                               
+                            
+                        </div> 
+                    </div>
+                    <img
+                        src="./assets/arrow.png"
+                        alt="Arrow icon"
+                        class="icon arrow"
+                        onclick="location.href='./#experience'"
+                    />
+                    </section>
+
+                        <section id="education">
+                            <p class="section__text__p1">MY JOURNEY</p>
+                            <h1 class="title">Education</h1>
+                            <div class="education-details-container">
+                                <div class="about-containers">
+                                <div class="details-container">
+                                    <h2 class="sub-title">BSc (Hons) in Software Engineering</h2>
+                                    <div class="article-container">
+
+                                        <p class="time-period">2025-present</p>
+
+                                        <p class="location1">University of Kelaniya - Faculty of Science</p>
+
+                                        <p>
+                                            I am a BSc (Hons) in Software Engineering student at the University of Kelaniya, 
+                                            specializing in the intersection of Cyber Security and UI/UX Engineering. 
+                                            
+                                        </p>
+                                    
+                                
+                                
+                                    </div>
+                                </div>
+                                 
+                                <div class="details-container">
+                                    <h2 class="sub-title">GCE A/L - Physical Science</h2>
+                                    <div class="article-container">
+                                        <p class="time-period">2023 A/L</p>
+
+                                        <p class="location1">MR/Sujatha Vidyalaya</p>
+
+                                        <p>Completed Mathematics, Chemistry, and Physics with distinction,
+                                            achieving a Z-Score of 1.5869 .</p>
+                                    
+                                    </div>
+                                </div>
+                            
+                            </div>
+                            <img
+                                src="./assets/arrow-image2.jpg"
+                                alt="Arrow icon"
+                                class="icon arrow"
+                                onclick="location.href='./#projects'"
+                            />
+                        </section>
+
+
+                        <section id="skills">
+                        <p class="section__text__p1">Explore My</p>
+                        <h1 class="title">Skills</h1>
+                        <div class="skills-details-container">
+                            <div class="about-containers">
+                            <div class="details-container">
+                                <h2 class="skills-sub-title">Frontend Development</h2>
+                                <div class="article-container-skills">
+                                    <article>
+                                        <img
+                                        src="./assets/html-thumbnail.jpg"
+                                        alt="skills icon"
+                                        class="icon"
+                                        />
+                                        <div>
+                                            <h3 class="language">HTML</h3>
+                                    
+                                        </div>
+                                    </article>
+
+                                    <article>
+                                        <img
+                                        src="./assets/css-new.png"
+                                        alt="Experience icon"
+                                        class="icon"
+                                        />
+                                        <div>
+                                            <h3 class="language">CSS</h3>
+                                    
+                                        </div>
+                                    </article>
+
+                                    <article>
+                                        <img
+                                        src="./assets/java-image.png"
+                                        alt="Experience icon"
+                                        class="icon"
+                                        />
+                                        <div>
+                                            <h3 class="language">Java</h3>
+                                        
+                                        </div>
+                                    </article>
+
+                                    <article>
+                                        <img
+                                        src="./assets/C-image.png"
+                                        alt="Experience icon"
+                                        class="icon"
+                                        />
+                                        <div>
+                                            <h3 class="language">C</h3>
+                                    
+                                        </div>
+                                    </article>
+
+                                    <article>
+                                        <img
+                                        src="./assets/JavaScript-image.png"
+                                        alt="Experience icon"
+                                        class="icon"
+                                        />
+                                        <div>
+                                            <h3 class="language">JavaScript</h3>
+                                    
+                                        </div>
+                                    </article>
+                                    
+                                </div>
+
+                            </div>
+                            <div class="details-container">
+                                <h2 class="skills-sub-title">Backend Development</h2>
+                                <div class="article-container-skills">
+                                    <article>
+                                        <img
+                                        src="./assets/mysql-image.png"
+                                        alt="Experience icon"
+                                        class="icon"
+                                        />
+                                        <div>
+                                        <h3 class="language">MySQL</h3>
+                                    
+                                        </div>
+                                    </article>
+                                    <article>
+                                        <img
+                                        src="./assets/git-images.png"
+                                        alt="Experience icon"
+                                        class="icon"
+                                        />
+                                        <div>
+                                        <h3 class="language">Git</h3>
+                                    
+                                        </div>
+                                    </article>
+                                    
+                                </div>
+                            
+                            </div>
+                        </div>
+                        
+                        <img
+                            src="./assets/arrow.png"
+                            alt="Arrow icon"
+                            class="icon arrow"
+                            onclick="location.href='./#projects'"
+                        />
+                    </section>
+
+
+                    <section id="projects">
+                    <p class="section__text__p1">BROWS MY RECENT</p>
+                    <h1 class="title">Projects</h1>
+                    <div class="experience-details-container">
+                        <div class="about-containers">
+                        <div class="details-container color-container">
+                            <div class="article-container">
+                                <img
+                                    src="./assets/youtube-clone.png"
+                                    alt="Project 1"
+                                    class="project-img"
+                                />
+                            </div>
+                            <h2 class="experience-sub-title project-title">YouTube UI Framework: A Deep Dive into Modern CSS Layouts</h2>
+                            <div class="btn-container">
+                            <button
+                                class="btn btn-color-2 project-btn"
+                                onclick="location.href='https://github.com/Nethmi922/YouTube-Clone'"
+                            >
+                                Github
+                            </button>
+                            <button
+                                class="btn btn-color-2 project-btn"
+                                onclick="location.href=' https://nethmi922.github.io/YouTube-Clone/'"
+                            >
+                                Live Demo
+                            </button>
+                            </div>
+                        </div>
+
+                        <!--<div class="details-container color-container">
+                            <div class="article-container">
+                            <img
+                                src="./assets/project-2.png"
+                                alt="Project 2"
+                                class="project-img"
+                            />
+                            </div>
+                            <h2 class="experience-sub-title project-title">Project Two</h2>
+                            <div class="btn-container">
+                            <button
+                                class="btn btn-color-2 project-btn"
+                                onclick="location.href='https://github.com/'"
+                            >
+                                Github
+                            </button>
+                            <button
+                                class="btn btn-color-2 project-btn"
+                                onclick="location.href='https://github.com/'"
+                            >
+                                Live Demo
+                            </button>
+                            </div>
+                        </div>``
+                        <div class="details-container color-container">
+                            <div class="article-container">
+                            <img
+                                src="./assets/project-3.png"
+                                alt="Project 3"
+                                class="project-img"
+                            />
+                            </div>
+                            <h2 class="experience-sub-title project-title">Project Three</h2>
+                            <div class="btn-container">
+                            <button
+                                class="btn btn-color-2 project-btn"
+                                onclick="location.href='https://github.com/'"
+                            >
+                                Github
+                            </button>
+                            <button
+                                class="btn btn-color-2 project-btn"
+                                onclick="location.href='https://github.com/'"
+                            >
+                                Live Demo
+                            </button>
+                            </div>
+                        </div>-->
+                        </div>
+                    </div>
+                    <img
+                        src="./assets/arrow.png"
+                        alt="Arrow icon"
+                        class="icon arrow"
+                        onclick="location.href='./#contact'"
+                    />
+                    </section>
+                    <section id="contact">
+                    <p class="section__text__p1">Get in Touch</p>
+                    <h1 class="title">Contact Me</h1>
+                    <div class="contact-info-upper-container">
+                        <div class="contact-info-container">
+                            <img
+                                src="./assets/gmail-image.jpg"
+                                alt="Email icon"
+                                class="icon contact-icon email-icon"
+                            />
+                            <p><a href="mailto:examplemail@gmail.com">nnavodya922@gmail.com</a></p>
+                        </div>
+
+                        <div class="contact-info-container">
+                            <img
+                                src="./assets/call-image.jpg"
+                                alt="Call icon"
+                                class="icon contact-icon"
+                            />
+                            <p>Call - 0753477364</p>
+                        </div>
+
+                        <div class="contact-info-container">
+                            <img
+                                src="./assets/linkedin-image.png"
+                                alt="LinkedIn icon"
+                                class="icon contact-icon"
+                            />
+                            <p><a href="https://www.linkedin.com/in/nethmi-navodya-75b521348/">LinkedIn</a></p>
+                        </div>
+                        
+                    </div>
+                    </section>
+                    <footer>
+                    <nav>
+                        <div class="nav-links-container">
+                        <ul class="nav-links">
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#experience">Experience</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                        </div>
+                    </nav>
+                    <p>Copyright &#169; 2023 Nethmi Navodya. All Rights Reserved.</p>
+                    </footer>
+                    <script src="script.js"></script>
+        
+        
+                </div>          
+        
+    </body>
+</html>
